@@ -672,3 +672,26 @@ article.page footer.page__meta { display: none !important; }
 .contact-line { margin-top: 2.2rem; padding: 1rem 1.2rem; border-radius: 2px; font-size: .9rem; color: $formal-muted;
   background: linear-gradient(90deg, rgba(140,176,210,.18), rgba(184,166,214,.18), rgba(236,206,132,.2)); }
 .home-page .page__title { display: none; }
+
+
+/* Masthead: soft Monet wash with a Van Gogh blue-to-ochre rule */
+.masthead {
+  border-bottom: 0 !important;
+  position: relative;
+  background:
+    linear-gradient(100deg, rgba(184,166,214,.28) 0%, rgba(140,176,210,.30) 30%, rgba(160,190,150,.26) 60%, rgba(236,206,132,.32) 100%),
+    #fbfaf7 !important;
+}
+.masthead:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, $vg-blue, #3d5fb0 45%, #8cb0d2 70%, $vg-gold);
+}
+.greedy-nav { background: transparent !important; }
+.greedy-nav .site-title { color: $vg-blue !important; font-weight: 700; }
+.greedy-nav .visible-links a { color: $formal-text !important; }
+.greedy-nav .visible-links a:before { background: $vg-gold !important; height: 3px !important; }
