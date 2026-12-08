@@ -110,8 +110,18 @@ author_profile: true
 </div>
 
 <details>
-<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
-<p><em>Notes will be added soon.</em></p>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (questions with solutions)</summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/01%20-%20Basic%20Concepts%20of%20Sampling%20and%20Random%20Sampling%20in%20R.html"><i class="fas fa-code"></i> Recitation 1: Basic Concepts of Sampling and Random Sampling in R (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/02%20-%20Probability%20Sampling%20Methods.html"><i class="fas fa-code"></i> Recitation 2: Probability Sampling Methods (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/03%20-%20Simple%20Random%20Sampling.pdf"><i class="fas fa-file-pdf"></i> Recitation 3: Simple Random Sampling</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/04%20-%20Stratified%20Random%20Sampling.pdf"><i class="fas fa-file-pdf"></i> Recitation 4: Stratified Random Sampling</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/05%20-%20Poststratification.pdf"><i class="fas fa-file-pdf"></i> Recitation 5: Poststratification</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/06%20-%20Systematic%20Sampling.pdf"><i class="fas fa-file-pdf"></i> Recitation 6: Systematic Sampling</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/07%20-%20Cluster%20Sampling.pdf"><i class="fas fa-file-pdf"></i> Recitation 7: Cluster Sampling</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/08%20-%20Survey%20Design%20with%20Unequal%20Cluster%20Sizes.pdf"><i class="fas fa-file-pdf"></i> Recitation 8: Survey Design with Unequal Cluster Sizes</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20365%20-%20Survey%20Sampling%20Techniques/09%20-%20MAXQDA%20-%20Qualitative%20Data%20Analysis.pdf"><i class="fas fa-file-pdf"></i> Recitation 9: MAXQDA - Qualitative Data Analysis</a></li>
+</ol>
 </details>
 
 </div>
@@ -126,8 +136,20 @@ author_profile: true
 </div>
 
 <details>
-<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
-<p><em>Notes will be added soon.</em></p>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (questions with solutions)</summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/01%20-%20Sampling%20Distributions.pdf"><i class="fas fa-file-pdf"></i> Recitation 1: Sampling Distributions</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/02%20-%20Method%20of%20Moments%20Estimation.pdf"><i class="fas fa-file-pdf"></i> Recitation 2: Method of Moments Estimation</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/03%20-%20Maximum%20Likelihood%20Estimation.pdf"><i class="fas fa-file-pdf"></i> Recitation 3: Maximum Likelihood Estimation</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/04%20-%20Evaluation%20of%20Estimators.pdf"><i class="fas fa-file-pdf"></i> Recitation 4: Evaluation of Estimators</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/05%20-%20Sufficient%20Statistics.pdf"><i class="fas fa-file-pdf"></i> Recitation 5: Sufficient Statistics</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/06%20-%20Complete%20Sufficient%20Statistics.pdf"><i class="fas fa-file-pdf"></i> Recitation 6: Complete Sufficient Statistics</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/07%20-%20Exponential%20Class%20of%20Distributions.pdf"><i class="fas fa-file-pdf"></i> Recitation 7: Exponential Class of Distributions</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/08%20-%20Minimal%20Sufficient%20and%20Ancillary%20Statistics.pdf"><i class="fas fa-file-pdf"></i> Recitation 8: Minimal Sufficient and Ancillary Statistics</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/09%20-%20Location%2C%20Scale%20and%20Location-Scale%20Families.pdf"><i class="fas fa-file-pdf"></i> Recitation 9: Location, Scale and Location-Scale Families</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/10%20-%20Interval%20Estimation.pdf"><i class="fas fa-file-pdf"></i> Recitation 10: Interval Estimation</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20303%20-%20Mathematical%20Statistics%20I/11%20-%20Interval%20Estimation%20-%20General%20Method.pdf"><i class="fas fa-file-pdf"></i> Recitation 11: Interval Estimation - General Method</a></li>
+</ol>
 </details>
 
 </div>
@@ -142,8 +164,17 @@ author_profile: true
 </div>
 
 <details>
-<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
-<p><em>Notes will be added soon.</em></p>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (questions with solutions)</summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/01%20-%20Simple%20Linear%20Regression%2C%20Transformations%20and%20Diagnostics%20-%20Solutions.pdf"><i class="fas fa-file-pdf"></i> Recitation 1: Simple Linear Regression, Transformations and Diagnostics</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/01%20-%20Simple%20Linear%20Regression%2C%20Transformations%20and%20Diagnostics.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/02%20-%20Simple%20and%20Multiple%20Linear%20Regression%20-%20Solutions.pdf"><i class="fas fa-file-pdf"></i> Recitation 2: Simple and Multiple Linear Regression</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/02%20-%20Simple%20and%20Multiple%20Linear%20Regression.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/03%20-%20Time%20Series%20Regression.html"><i class="fas fa-code"></i> Recitation 3: Time Series Regression (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/04%20-%20Dealing%20with%20Trend%20and%20Seasonality%20in%20Time%20Series%20Regression%20-%20Solutions.pdf"><i class="fas fa-file-pdf"></i> Recitation 4: Dealing with Trend and Seasonality in Time Series Regression</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/04%20-%20Dealing%20with%20Trend%20and%20Seasonality%20in%20Time%20Series%20Regression.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/05%20-%20Time%20Series%20Regression%20with%20Autocorrelated%20Errors.pdf"><i class="fas fa-file-pdf"></i> Recitation 5: Time Series Regression with Autocorrelated Errors</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/06%20-%20Augmented%20Dickey-Fuller%20Test%20and%20Cointegration.pdf"><i class="fas fa-file-pdf"></i> Recitation 6: Augmented Dickey-Fuller Test and Cointegration</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/06%20-%20Augmented%20Dickey-Fuller%20Test%20and%20Cointegration%20-%20R%20Codes.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/07%20-%20ARCH%20and%20GARCH%20Models%20in%20Financial%20Time%20Series.html"><i class="fas fa-code"></i> Recitation 7: ARCH and GARCH Models in Financial Time Series (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20486%20-%20Applied%20Statistics%20and%20Econometrics/08%20-%20Longitudinal%20%28Panel%29%20Data%20Analysis.html"><i class="fas fa-code"></i> Recitation 8: Longitudinal (Panel) Data Analysis (HTML)</a></li>
+</ol>
 </details>
 
 </div>
