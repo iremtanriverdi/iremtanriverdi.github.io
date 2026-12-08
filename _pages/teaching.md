@@ -12,6 +12,28 @@ author_profile: true
 
 <div class="course-section">
 
+<h3>Applied Time Series Analysis</h3>
+<p><strong>Fall 2026</strong></p>
+
+<div class="course-topics">
+<strong>Topics Covered:</strong> Time series components and exploratory analysis, stationarity and transformations (Box-Cox), autocorrelation (ACF, PACF, EACF), unit root and stationarity tests (ADF, KPSS), ARMA and ARIMA modelling, model identification, estimation and diagnostic checking, forecasting. Applications in R.
+</div>
+
+</div>
+
+<div class="course-section">
+
+<h3>Modern Database Systems</h3>
+<p><strong>Fall 2026</strong></p>
+
+<div class="course-topics">
+<strong>Topics Covered:</strong> Relational data model, SQL for data definition and manipulation, filtering, sorting and aggregation, joins, subqueries, views, database design and normalization. Hands-on lab sessions in SQL.
+</div>
+
+</div>
+
+<div class="course-section">
+
 <h3>Probability I</h3>
 <p><strong>Fall 2025</strong></p>
 
