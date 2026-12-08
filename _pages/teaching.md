@@ -189,10 +189,27 @@ author_profile: true
 </div>
 
 <details>
-<summary><i class="fas fa-download"></i> <strong>Lecture Notes</strong></summary>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (R notebooks and solved exercises)</summary>
 <ol>
-<li><a href="https://iremtanriverdi.github.io/assets/Statistical_Computing_with_R-R.zip"><i class="fas fa-file-archive"></i> Statistical Computing with R (ZIP, 14 MB)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/R-%20Review.html"><i class="fas fa-code"></i> Recitation 1: Review of R (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Random%20Number%20Generation%20-%20Inverse%20Transformation%20method.html"><i class="fas fa-code"></i> Recitation 2: Random Number Generation: Inverse Transformation Method (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Random%20Number%20Generation%20-%20Rejection%20sampling.html"><i class="fas fa-code"></i> Recitation 3: Random Number Generation: Rejection Sampling (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Transformation-%20sums%20and%20mixtures.html"><i class="fas fa-code"></i> Recitation 4: Transformations, Sums and Mixtures (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Monte%20Carlo%20Integration.html"><i class="fas fa-code"></i> Recitation 5: Monte Carlo Integration (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Monte%20Carlo-Variance%20Reduction.html"><i class="fas fa-code"></i> Recitation 6: Monte Carlo: Variance Reduction (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Monte%20Carlo%20Methods%20In%20Statistical%20Inference.html"><i class="fas fa-code"></i> Recitation 7: Monte Carlo Methods in Statistical Inference (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Monte%20Carlo%20Methods%20In%20Statistical%20Inference-Hypothesis%20Testing%20and%20Confidence%20Intervals.html"><i class="fas fa-code"></i> Recitation 8: Monte Carlo Methods in Statistical Inference: Hypothesis Testing and Confidence Intervals (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Bootstrap%20and%20Jackknife.html"><i class="fas fa-code"></i> Recitation 9: Bootstrap and Jackknife (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Probability%20Density%20Estimation.html"><i class="fas fa-code"></i> Recitation 10: Probability Density Estimation (HTML)</a></li>
 </ol>
+<p><strong>Solved Exercises</strong></p>
+<ul>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Solved-Exercises/Inverse%20Transformation%20Method%20and%20Rejection%20Sampling.html"><i class="fas fa-code"></i> Inverse Transformation Method and Rejection Sampling (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Solved-Exercises/Monte%20Carlo%20Integration%20and%20Variance%20Reduction.html"><i class="fas fa-code"></i> Monte Carlo Integration and Variance Reduction (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Solved-Exercises/Monte%20Carlo%20Integration%20for%20Statistical%20Inference.html"><i class="fas fa-code"></i> Monte Carlo Integration for Statistical Inference (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/Computational_Statistics_with_R/Solved-Exercises/Bootstrap%20and%20Jackknife.html"><i class="fas fa-code"></i> Bootstrap and Jackknife (HTML)</a></li>
+</ul>
+<p><a href="https://iremtanriverdi.github.io/assets/Statistical_Computing_with_R-R.zip"><i class="fas fa-file-archive"></i> Download all notes (ZIP, 14 MB)</a></p>
 </details>
 
 </div>
