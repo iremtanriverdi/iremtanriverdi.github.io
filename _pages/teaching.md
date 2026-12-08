@@ -208,8 +208,26 @@ author_profile: true
 </div>
 
 <details>
-<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
-<p><em>Notes will be added soon.</em></p>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (questions with solutions)</summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/01%20-%20Review%20of%20Multiple%20Linear%20Regression%20in%20R.html"><i class="fas fa-code"></i> Recitation 1: Review of Multiple Linear Regression in R (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/02%20-%20Weighted%20Least%20Squares%20and%20Polynomial%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 2: Weighted Least Squares and Polynomial Regression</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/02%20-%20Weighted%20Least%20Squares%20and%20Polynomial%20Regression%20-%20R%20Notebook.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/03%20-%20Variable%20Selection%20and%20Model%20Building.pdf"><i class="fas fa-file-pdf"></i> Recitation 3: Variable Selection and Model Building</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/04%20-%20ANOVA%20and%20Its%20Relation%20with%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 4: ANOVA and Its Relation with Regression</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/04%20-%20ANOVA%20and%20Its%20Relation%20with%20Regression%20-%20R%20Codes.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/05%20-%20ANCOVA.pdf"><i class="fas fa-file-pdf"></i> Recitation 5: ANCOVA</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/06%20-%20Nonlinear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 6: Nonlinear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/07%20-%20Nonlinear%20Regression%20-%20Gauss-Newton%20Method.pdf"><i class="fas fa-file-pdf"></i> Recitation 7: Nonlinear Regression - Gauss-Newton Method</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/08%20-%20Generalized%20Linear%20Models.pdf"><i class="fas fa-file-pdf"></i> Recitation 8: Generalized Linear Models</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/09%20-%20Logistic%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 9: Logistic Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/10%20-%20Logistic%20Regression%20-%20Applications.pdf"><i class="fas fa-file-pdf"></i> Recitation 10: Logistic Regression - Applications</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/11%20-%20Model%20Evaluation%20Metrics%20for%20Logistic%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 11: Model Evaluation Metrics for Logistic Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/12%20-%20Poisson%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 12: Poisson Regression</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/12%20-%20Poisson%20Regression%20-%20R%20Notebook.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/13%20-%20Logistic%2C%20Probit%20and%20Poisson%20Regression%20in%20R%20-%20Solutions.pdf"><i class="fas fa-file-pdf"></i> Recitation 13: Logistic, Probit and Poisson Regression in R</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/13%20-%20Logistic%2C%20Probit%20and%20Poisson%20Regression%20in%20R.html"><i class="fas fa-code"></i> R Notebook (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/14%20-%20Robust%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 14: Robust Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/15%20-%20Robust%20Linear%2C%20Poisson%20and%20Logistic%20Regression%20in%20R.html"><i class="fas fa-code"></i> Recitation 15: Robust Linear, Poisson and Logistic Regression in R (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/16%20-%20Time%20Series%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 16: Time Series Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20364%20-%20Linear%20Models%20II/17%20-%20Bootstrap%20Regression%2C%20Neural%20Networks%20and%20Regression%20Trees.html"><i class="fas fa-code"></i> Recitation 17: Bootstrap Regression, Neural Networks and Regression Trees (HTML)</a></li>
+</ol>
 </details>
 
 </div>
