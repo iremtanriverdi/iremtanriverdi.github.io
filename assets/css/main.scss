@@ -357,3 +357,121 @@ img.emoji {
   margin: 0 .05em 0 .1em;
   vertical-align: -0.1em;
 }
+
+
+/* ==========================================================================
+   FORMAL / ACADEMIC LOOK
+   Palette: navy accent, neutral greys, white page
+   ========================================================================== */
+
+$formal-accent: #1f3a5f;      // navy
+$formal-accent-dark: #142840;
+$formal-text: #222831;
+$formal-muted: #5a6270;
+$formal-border: #e2e5ea;
+$formal-bg-soft: #f6f7f9;
+$formal-serif: Georgia, "Times New Roman", Times, serif;
+
+body {
+  background-color: #ffffff;
+  color: $formal-text;
+}
+
+/* Headings in a serif face for an academic tone */
+h1, h2, h3, h4,
+.page__title,
+.sidebar .author__name,
+.site-title {
+  font-family: $formal-serif !important;
+  color: $formal-text;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.page__content h2 {
+  border-bottom: 1px solid $formal-border;
+  padding-bottom: 0.3em;
+}
+
+/* Links: navy, underline on hover only */
+a,
+.page__content a {
+  color: $formal-accent;
+  text-decoration: none;
+}
+a:hover,
+.page__content a:hover {
+  color: $formal-accent-dark;
+  text-decoration: underline;
+}
+
+/* Masthead: white with a thin rule underneath */
+.masthead {
+  background-color: #ffffff;
+  border-bottom: 1px solid $formal-border;
+}
+.greedy-nav {
+  background-color: #ffffff;
+}
+.greedy-nav a,
+.greedy-nav .site-title {
+  color: $formal-text !important;
+}
+.greedy-nav .visible-links a:before {
+  background: $formal-accent !important;
+}
+.greedy-nav button {
+  background-color: $formal-accent;
+}
+
+/* Sidebar */
+.sidebar .author__bio,
+.sidebar .author__bio p {
+  color: $formal-muted;
+}
+.btn--inverse,
+.author__urls-wrapper button {
+  color: $formal-accent !important;
+  border-color: $formal-accent !important;
+}
+
+hr {
+  border-top: 1px solid $formal-border;
+}
+
+/* Footer: soft grey, small muted text */
+.page__footer {
+  background-color: $formal-bg-soft;
+  border-top: 1px solid $formal-border;
+  color: $formal-muted;
+}
+.page__footer a {
+  color: $formal-muted;
+}
+
+/* Teaching cards: white card, thin border, navy accent */
+.course-section {
+  background-color: #ffffff !important;
+  border: 1px solid $formal-border;
+  border-left: 3px solid $formal-accent !important;
+  border-radius: 2px !important;
+  box-shadow: none;
+}
+.course-section h3 {
+  margin-top: 0;
+  color: $formal-text;
+}
+.course-topics,
+.course-topics strong {
+  color: $formal-muted !important;
+}
+.course-section details summary {
+  cursor: pointer;
+  color: $formal-accent;
+}
+.course-section details summary strong {
+  color: $formal-accent;
+}
+.course-section details ol {
+  margin-top: 0.75em;
+}
