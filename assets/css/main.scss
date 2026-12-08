@@ -513,3 +513,162 @@ hr {
 .page__footer a {
   color: $formal-muted !important;
 }
+
+
+/* ==========================================================================
+   EDITORIAL THEME (home + all pages)
+   Impressionist accents: Monet water-lily tones, Van Gogh night blue and ochre
+   ========================================================================== */
+
+$vg-blue: #24408e;
+$vg-ochre: #9a6a12;
+$vg-gold: #d9a628;
+$sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+/* Sidebar links always visible (no Follow button) */
+.sidebar .author__urls {
+  display: block !important;
+  position: static !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+.sidebar .author__urls:before,
+.sidebar .author__urls:after { display: none !important; }
+.sidebar .author__urls-wrapper button { display: none !important; }
+
+/* Remove the previous/next pager and empty meta rules under pages */
+.pagination--pager,
+nav.pagination,
+.page__related,
+.page__share,
+.page__meta { display: none !important; }
+.page__content + footer,
+article.page footer.page__meta { display: none !important; }
+
+/* Page titles with a short painted underline */
+.page__title {
+  position: relative;
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.4rem !important;
+}
+.page__title:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.5rem;
+  height: 3px;
+  background: linear-gradient(90deg, $vg-blue, #3d5fb0 55%, $vg-gold);
+}
+
+/* Section headings inside pages */
+.page__content h2 {
+  font-size: 1.2rem !important;
+  border-bottom: 1px solid $formal-border;
+  padding-bottom: 0.35rem;
+  margin-top: 2rem !important;
+}
+.page__content h2:before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: $vg-gold;
+  vertical-align: middle;
+  transform: translateY(-2px);
+}
+.page__content hr { border: 0; border-top: 1px dotted #d5d9df; margin: 1.4rem 0; }
+
+/* Numbered items (projects) */
+.page__content { counter-reset: item; }
+.projects-page .page__content h3 { counter-increment: item; }
+.projects-page .page__content h3:before {
+  content: counter(item, decimal-leading-zero);
+  display: block;
+  font-family: $sans;
+  font-weight: 300;
+  font-size: 1.4rem;
+  color: $vg-gold;
+  margin-bottom: 0.2rem;
+}
+
+/* Publications */
+.publication-item {
+  border-bottom: 1px dotted #d5d9df;
+  padding: 0.6rem 0 1.2rem;
+  margin-bottom: 0.6rem;
+}
+.publication-title {
+  font-size: 1.05rem !important;
+  line-height: 1.4 !important;
+}
+.pub-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 0.4rem;
+  font-family: $sans;
+}
+.pub-metrics span {
+  padding: 0 1.4rem;
+  border-left: 1px solid $formal-border;
+  font-size: 0.95rem;
+  color: $formal-text;
+}
+.pub-metrics span:first-child { padding-left: 0; border-left: 0; }
+.pub-metrics b { font-weight: 700; color: $vg-blue; font-variant-numeric: lining-nums; }
+.pub-metrics-note { font-size: 0.75rem; color: $formal-muted; margin: 0 0 1.6rem; }
+
+/* Home page */
+.intro {
+  position: relative;
+  border-radius: 4px;
+  padding: 1.6rem 1.8rem;
+  margin: 0.5rem 0 2.2rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 38% 55% at 8% 20%, rgba(184,166,214,.55), transparent 70%),
+    radial-gradient(ellipse 30% 45% at 32% 85%, rgba(160,190,150,.50), transparent 70%),
+    radial-gradient(ellipse 35% 60% at 62% 15%, rgba(140,176,210,.50), transparent 70%),
+    radial-gradient(ellipse 28% 40% at 88% 75%, rgba(236,206,132,.55), transparent 70%),
+    radial-gradient(ellipse 22% 35% at 75% 40%, rgba(214,170,190,.40), transparent 70%),
+    #f4f1ea;
+}
+.intro:before { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.28); pointer-events: none; }
+.intro:after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient($vg-blue, #3d5fb0 60%, $vg-gold); }
+.intro > * { position: relative; }
+.intro__eyebrow { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: $vg-ochre; margin: 0 0 .6rem; font-weight: 600; }
+.intro__statement { font-family: $formal-serif; font-size: 1.5rem; line-height: 1.42; color: $formal-text; margin: 0 0 .9rem; }
+.intro__statement em { color: $vg-blue; }
+.intro__now { font-size: .92rem; color: $formal-muted; margin: 0; }
+.intro__now a { font-weight: 600; }
+
+.sec-label { display: flex; align-items: baseline; gap: .8rem; margin: 2rem 0 1rem; border-bottom: 1px solid $formal-border; padding-bottom: .4rem; }
+.sec-label h2 { font-size: 1.15rem !important; margin: 0 !important; border: 0 !important; padding: 0 !important; }
+.sec-label h2:before { display: none !important; }
+.sec-label span { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: $vg-ochre; font-weight: 600; }
+
+.themes { margin: 0; padding: 0; list-style: none; }
+.themes li { display: grid; grid-template-columns: 3.2rem 1fr; gap: .2rem 1rem; padding: .85rem 0; border-bottom: 1px dotted #d5d9df; }
+.themes li:last-child { border-bottom: 0; }
+.themes .num { font-family: $sans; font-weight: 300; font-size: 1.5rem; color: $vg-gold; line-height: 1; }
+.themes h3 { font-size: 1.02rem !important; margin: 0 0 .2rem !important; }
+.themes p { margin: 0; font-size: .88rem; color: $formal-muted; }
+
+.timeline { margin: 0; padding: 0; list-style: none; }
+.timeline li { display: grid; grid-template-columns: 4.2rem 1fr; gap: 1rem; padding: .7rem 0; }
+.timeline .yr { font-family: $sans; font-weight: 700; font-size: .95rem; color: $vg-blue; padding-top: .1rem; }
+.timeline .ttl { font-size: .95rem; display: block; line-height: 1.45; }
+.timeline .ttl a { color: $formal-text; }
+.timeline .ttl a:hover { color: $formal-accent; }
+.timeline .venue { font-size: .82rem; color: $formal-muted; font-style: italic; }
+.timeline .tag { font-style: normal; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; border: 1px solid #d5d9df; border-radius: 2px; padding: 0 .35rem; margin-left: .4rem; color: $formal-muted; }
+
+.teach-note { font-size: .92rem; color: $formal-muted; }
+.contact-line { margin-top: 2.2rem; padding: 1rem 1.2rem; border-radius: 2px; font-size: .9rem; color: $formal-muted;
+  background: linear-gradient(90deg, rgba(140,176,210,.18), rgba(184,166,214,.18), rgba(236,206,132,.2)); }
+.home-page .page__title { display: none; }
