@@ -5,6 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
+<div class="pub-metrics"><span><b>40</b> Citations</span><span><b>2</b> h-index</span><span><b>35.9</b> Research Interest Score</span></div>
+<p class="pub-metrics-note">Source: ResearchGate, December 2026.</p>
+
 ## Peer-Reviewed Journal Articles
 
 <div class="publication-item">
