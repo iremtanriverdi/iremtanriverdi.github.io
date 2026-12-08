@@ -19,6 +19,12 @@ author_profile: true
 <strong>Topics Covered:</strong> Time series components and exploratory analysis, stationarity and transformations (Box-Cox), autocorrelation (ACF, PACF, EACF), unit root and stationarity tests (ADF, KPSS), ARMA and ARIMA modelling, model identification, estimation and diagnostic checking, forecasting. Applications in R.
 </div>
 
+
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
+
 </div>
 
 <div class="course-section">
@@ -29,6 +35,12 @@ author_profile: true
 <div class="course-topics">
 <strong>Topics Covered:</strong> Relational data model, SQL for data definition and manipulation, filtering, sorting and aggregation, joins, subqueries, views, database design and normalization. Hands-on lab sessions in SQL.
 </div>
+
+
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
 
 </div>
 
@@ -97,7 +109,10 @@ author_profile: true
 <strong>Topics Covered:</strong> Introduction to survey sampling. Probability sampling techniques. Simple random sampling. Stratified element sampling. Systematic sampling. Equal sized cluster sampling. Unequal sized cluster sampling. PPS selection techniques. Sampling errors. Survey research methods. Planning of sample surveys. Questionnaire design techniques. Survey research project.
 </div>
 
-<a href="#" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
 
 </div>
 
@@ -110,7 +125,10 @@ author_profile: true
 <strong>Topics Covered:</strong> Common theoretical distributions. Sampling distributions. Principles of point estimation. Techniques of estimation. Properties of point estimators. Optimality criteria in estimation. Likelihood principle. Sufficiency principle. Completeness. Confidence Intervals with General method and pivotal method.
 </div>
 
-<a href="#" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
 
 </div>
 
@@ -123,7 +141,10 @@ author_profile: true
 <strong>Topics Covered:</strong> Introduction to econometrics, linear regression models, time series regression, ARIMA, SARIMA, ARCH, GARCH, panel data models, instrumental variables, and simultaneous equations models.
 </div>
 
-<a href="#" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
 
 </div>
 
@@ -136,7 +157,12 @@ author_profile: true
 <strong>Topics Covered:</strong> Random number generation. Generating from other distributions. Monte Carlo methods for inferential statistics. Resampling. Data partitioning. Cross-validation. Bootstraping. Jackknifing. Tools for exploratory and graphical data analysis. Nonparametric probability density estimation.
 </div>
 
-<a href="https://iremtanriverdi.github.io/assets/Statistical_Computing_with_R-R.zip" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Lecture Notes</strong></summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/Statistical_Computing_with_R-R.zip"><i class="fas fa-file-archive"></i> Statistical Computing with R (ZIP, 14 MB)</a></li>
+</ol>
+</details>
 
 </div>
 
@@ -149,7 +175,26 @@ author_profile: true
 <strong>Topics Covered:</strong> Simple and multiple linear regression, matrix approach to linear models, model assumptions, ordinary least squares (OLS), hypothesis testing in regression. Model adequecy checking. Multicollinearity. Transformations. Model selection. Weighted Least Square estimation.
 </div>
 
-<a href="#" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong> (questions with solutions)</summary>
+<ol>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/01%20-%20Matrix%20Review.pdf"><i class="fas fa-file-pdf"></i> Recitation 1: Matrix Review</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/02%20-%20Simple%20Linear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 2: Simple Linear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/03%20-%20Least%20Squares%20Estimation%20in%20Simple%20Linear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 3: Least Squares Estimation in Simple Linear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/04%20-%20Estimation%20of%20Sigma%20Squared%20and%20Inference%20in%20SLR.pdf"><i class="fas fa-file-pdf"></i> Recitation 4: Estimation of Sigma Squared and Inference in SLR</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/05%20-%20Multiple%20Linear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 5: Multiple Linear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/06%20-%20Inference%20in%20Multiple%20Linear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 6: Inference in Multiple Linear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/07%20-%20Extrapolation.pdf"><i class="fas fa-file-pdf"></i> Recitation 7: Extrapolation</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/08%20-%20Multicollinearity.pdf"><i class="fas fa-file-pdf"></i> Recitation 8: Multicollinearity</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/09%20-%20Outliers%20and%20Residual%20Analysis.pdf"><i class="fas fa-file-pdf"></i> Recitation 9: Outliers and Residual Analysis</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/10%20-%20Influential%20Observations.pdf"><i class="fas fa-file-pdf"></i> Recitation 10: Influential Observations</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/10%20-%20Influential%20Observations%20-%20R%20Lab.html"><i class="fas fa-code"></i> R Lab (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/11%20-%20Indicator%20%28Dummy%29%20Variables.pdf"><i class="fas fa-file-pdf"></i> Recitation 11: Indicator (Dummy) Variables</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/12%20-%20Dummy%20Variables%20and%20Principal%20Component%20Analysis%20in%20R%20-%20Solutions.pdf"><i class="fas fa-file-pdf"></i> Recitation 12: Dummy Variables and Principal Component Analysis in R</a> &middot; <a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/12%20-%20Dummy%20Variables%20and%20Principal%20Component%20Analysis%20in%20R.html"><i class="fas fa-code"></i> R Lab (HTML)</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/13%20-%20Polynomial%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 13: Polynomial Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/14%20-%20Transformations%20and%20Nonlinear%20Regression.pdf"><i class="fas fa-file-pdf"></i> Recitation 14: Transformations and Nonlinear Regression</a></li>
+<li><a href="https://iremtanriverdi.github.io/assets/STAT%20363%20-%20Linear%20Models%20I/15%20-%20Variable%20Selection%20and%20Model%20Building.pdf"><i class="fas fa-file-pdf"></i> Recitation 15: Variable Selection and Model Building</a></li>
+</ol>
+</details>
 
 </div>
 
@@ -162,7 +207,10 @@ author_profile: true
 <strong>Topics Covered:</strong> Generalized linear models (GLMs),non-linear regression, logistic regression, Poisson regression, Robust regression, time series regression, machine learning models.
 </div>
 
-<a href="#" class="download-link"><i class="fas fa-download"></i> Download Lecture Notes</a>
+<details>
+<summary><i class="fas fa-download"></i> <strong>Recitation Notes</strong></summary>
+<p><em>Notes will be added soon.</em></p>
+</details>
 
 </div>
 
