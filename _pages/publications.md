@@ -74,7 +74,7 @@ Observations of the asteroids have been performed as long as it has been feasibl
 
 <h3 class="publication-title">Correlation-Aware Bayesian Aggregation of Large Language Models with Identifiability and Calibrated, Distribution-Free Uncertainty</h3>
 
-<p><strong>Tanriverdi, I. (2026).</strong><br>
+<p><strong>Tanriverdi, I., & Yozgatligil, C. (2026).</strong><br>
 <em>Correlation-Aware Bayesian Aggregation of Large Language Models with Identifiability and Calibrated, Distribution-Free Uncertainty.</em><br>
 <strong>International Conference Applied Statistics 2026</strong>, Koper, Slovenia, 21&ndash;23 September 2026, p. 62 (abstract).</p>
 
