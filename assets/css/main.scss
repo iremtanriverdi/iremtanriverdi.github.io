@@ -475,3 +475,41 @@ hr {
 .course-section details ol {
   margin-top: 0.75em;
 }
+
+
+/* Publications: plain, formal abstract toggle and DOI links */
+.abstract-section {
+  border: 1px solid $formal-border;
+  border-radius: 2px;
+}
+.abstract-section summary {
+  background-color: #ffffff;
+  color: $formal-accent;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.9rem;
+}
+.abstract-section summary::before {
+  content: "\25B8";
+  display: inline-block;
+  margin-right: 0.5em;
+  transition: transform 0.2s ease;
+}
+.abstract-section[open] summary::before {
+  transform: rotate(90deg);
+}
+.abstract-section summary:hover {
+  background-color: $formal-bg-soft;
+}
+.publication-item a[href*="doi.org"] {
+  color: $formal-accent;
+  font-family: inherit;
+}
+
+/* Footer text readable on the grey background */
+.page__footer,
+.page__footer-copyright,
+.page__footer-follow .social-icons strong,
+.page__footer-follow .social-icons a,
+.page__footer a {
+  color: $formal-muted !important;
+}
